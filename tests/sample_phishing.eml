@@ -1,0 +1,10 @@
+From: Security Team <alert@example.invalid>
+Reply-To: help@different-example.invalid
+To: student@example.test
+Subject: URGENT: Verify your account immediately
+Authentication-Results: mx.example.test; spf=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your account will be suspended. Click here to verify your account:
+http://account-security.invalid/verify-login
