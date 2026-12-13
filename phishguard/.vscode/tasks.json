@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "PhishGuard: Offline Demo Scan",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"phishguard.cli",
+				"scan-url",
+				"https://example.com",
+				"--offline",
+				"--no-intel"
+			],
+			"isBackground": false
+		}
+	]
+}
